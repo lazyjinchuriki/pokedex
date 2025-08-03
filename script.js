@@ -59,7 +59,7 @@ const regions = {
   },
   paldea: {
     start: 906,
-    end: 1010,
+    end: 1025,
   },
 };
 
